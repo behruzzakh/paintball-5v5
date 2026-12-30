@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breakout 5v5 Paintball</title>
+<meta name="description" content="Tournament paintball in your browser. Lead a team of five against five bots, for mouse and keyboard.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='%23d8f000'/></svg>">
+  <script type="module" crossorigin src="./assets/index-D-wPlqji.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-4RD7D0F5.css">
+</head>
+<body>
+<canvas id="view"></canvas><canvas id="goggles" hidden></canvas>
+<div id="hud" hidden>
+  <div id="top"><div class="side t0"><b id="n0"></b><span class="pips" id="p0"></span></div><div class="score" id="s0">0</div><div id="clock">2:30</div><div class="score" id="s1">0</div><div class="side t1"><span class="pips" id="p1"></span><b id="n1"></b></div></div>
+  <div id="feed"></div><div id="calls"></div><div id="cross"><i></i><i></i><i></i><i></i></div><div id="mark">✕</div>
+  <div id="big"></div><div id="sub"></div><div id="hint"></div>
+  <div id="ammo"><div id="hop"><span id="balls">200</span><small>in hopper</small></div><div id="bar"><i id="level"></i></div><div id="pods"></div></div>
+  <div id="dirs"></div>
+</div>
+<div id="board" hidden></div><div id="fps" hidden></div>
+<div id="menu"><div class="panel">
+  <h1>BREAKOUT<em>5v5</em></h1><p class="tag" id="tag">Tournament speedball. One hit and you’re out.</p>
+  <p class="touch">This game needs a mouse and keyboard. Open this link on a computer to play.</p>
+  <button id="play">Play match</button><button id="restart" class="ghost" hidden>End match</button>
+  <div class="row"><label for="team">Team</label><div class="seg" id="team"></div></div>
+  <div class="row" id="fieldRow"><label for="field">Field</label><div class="seg" id="field"></div></div>
+  <div class="row"><label for="diff">Bots</label><div class="seg" id="diff"></div></div>
+  <div class="row"><label for="help">Aim help</label><div class="seg" id="help"></div></div>
+  <div class="row"><label for="qual">Graphics</label><div class="seg" id="qual"></div></div>
+  <div class="row"><label for="sens">Sensitivity<small>CS2 scale</small></label><span class="two"><input id="sens" type="range" min="0.2" max="8" step="0.01"><input id="sensN" type="number" min="0.05" max="20" step="0.01" aria-label="Sensitivity as a number"></span></div>
+  <div class="row"><label for="vol">Volume</label><input id="vol" type="range" min="0" max="1" step="0.02"></div>
+  <dl><dt>W A S D</dt><dd>Move</dd><dt>Shift</dt><dd>Sprint</dd><dt>C</dt><dd>Crouch, or slide while sprinting</dd><dt>Q / E</dt><dd>Lean left / right</dd><dt>Space</dt><dd>Jump</dd><dt>Left click</dt><dd>Shoot</dd><dt>Right click</dt><dd>Steady aim</dd><dt>R</dt><dd>Load a pod</dd><dt>Tab</dt><dd>Scoreboard</dd><dt>F3</dt><dd>Frame rate</dd></dl>
+  <p class="rule">Eliminate all five opponents or reach the buzzer at their start gate. First to four points wins.</p>
+</div></div>
+<div id="load"><span>Building the field</span></div>
+</body></html>
